@@ -1,0 +1,4 @@
+https://github.com/Bayt-al-Hikmah/Esp32S3
+https://pdaakadoall.litres.ru/book/artem-demidenko/esp32-dlya-nachinauschih-umnyy-dom-svoimi-rukami-71678896/chitat-onlayn/#1
+https://www.emqx.com/en/blog/esp32-connects-to-the-free-public-mqtt-broker#1
+https://www.espressif.com/
